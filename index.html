@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="CangaCanga — projet de réservation de taxis et de communication entre clients et chauffeurs au Burundi.">
+<title>CangaCanga — Réservation de taxi au Burundi</title>
+<style>
+:root{--navy:#10243a;--blue:#1769aa;--gold:#f4b942;--pale:#f3f7fb;--ink:#172536;--muted:#607184;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6}
+header{background:var(--navy);color:white;position:sticky;top:0;z-index:5}
+nav{max-width:1100px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.3px}.logo span{color:var(--gold)}
+nav a{color:white;text-decoration:none;font-size:.92rem;margin-left:16px}
+.hero{background:linear-gradient(120deg,#10243a,#1769aa);color:white;padding:76px 22px}
+.wrap{max-width:1100px;margin:auto}.hero-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:center}
+.eyebrow{color:var(--gold);font-weight:700;text-transform:uppercase;letter-spacing:1.5px;font-size:.8rem}
+h1{font-size:clamp(2.3rem,5vw,4.2rem);line-height:1.08;margin:14px 0 20px}
+.hero p{font-size:1.12rem;color:#e3edf7;max-width:650px}
+.btn{display:inline-block;background:var(--gold);color:#172536;text-decoration:none;padding:13px 20px;border-radius:9px;font-weight:700;margin-top:14px}
+.hero-card{background:#ffffff16;border:1px solid #ffffff40;border-radius:18px;padding:28px}
+.hero-card strong{font-size:1.2rem}.hero-card p{font-size:.98rem}
+section{padding:66px 22px}.soft{background:var(--pale)}
+h2{font-size:2rem;margin:0 0 14px;color:var(--navy)}.lead{color:var(--muted);max-width:760px;margin-top:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
+.card{background:white;border:1px solid #e2eaf1;border-radius:14px;padding:23px;box-shadow:0 6px 20px #10243a0a}
+.card .symbol{font-size:1.8rem}.card h3{margin:10px 0 6px;color:var(--navy)}
+.steps{counter-reset:step}.step{display:flex;gap:16px;margin:20px 0;align-items:flex-start}
+.num{background:var(--blue);color:white;border-radius:50%;width:34px;height:34px;display:grid;place-items:center;flex:none;font-weight:bold}
+.price-note{background:#fff7e5;border-left:4px solid var(--gold);padding:16px 18px;border-radius:8px}
+form{max-width:700px;background:white;padding:24px;border-radius:14px;border:1px solid #e2eaf1}
+label{display:block;font-weight:700;margin:14px 0 6px}input,select,textarea{width:100%;padding:12px;border:1px solid #cbd6e1;border-radius:8px;font:inherit}
+button{border:0;background:var(--blue);color:white;padding:13px 20px;border-radius:8px;font-weight:700;font-size:1rem;margin-top:18px}
+.small{font-size:.88rem;color:var(--muted)}
+footer{background:var(--navy);color:#dce7f2;padding:32px 22px}footer a{color:var(--gold)}
+@media(max-width:760px){nav{align-items:flex-start;flex-direction:column}nav a{margin:0 12px 0 0}.hero-grid,.cards{grid-template-columns:1fr}.hero{padding:55px 22px}section{padding:50px 22px}}
+</style>
+</head>
+<body>
+<header>
+<nav>
+  <div class="logo">Canga<span>Canga</span></div>
+  <div>
+    <a href="#accueil">Accueil</a><a href="#apropos">À propos</a><a href="#services">Services</a><a href="#reservation">Réservation</a><a href="#contact">Contact</a>
+  </div>
+</nav>
+</header>
+<main>
+<section class="hero" id="accueil">
+<div class="wrap hero-grid">
+  <div>
+    <div class="eyebrow">Mobilité au Burundi</div>
+    <h1>Votre trajet commence avec CangaCanga.</h1>
+    <p>CangaCanga est un projet de réservation de taxis qui facilite la mise en relation entre les clients et les chauffeurs, pour organiser les déplacements plus simplement.</p>
+    <a class="btn" href="#reservation">Demander une réservation</a>
+  </div>
+  <div class="hero-card">
+    <strong>Un contact plus simple entre clients et chauffeurs</strong>
+    <p>Consultez les informations de trajet, exprimez votre demande et échangez avec le chauffeur selon les fonctionnalités disponibles du service.</p>
+  </div>
+</div>
+</section>
+<section id="apropos">
+<div class="wrap">
+  <h2>À propos de CangaCanga</h2>
+  <p class="lead">CangaCanga est un projet développé au Burundi autour de la réservation de taxis et de la communication entre passagers et chauffeurs. Son objectif est de rendre la demande et l'organisation d'un trajet plus faciles.</p>
+  <p>Le service est en cours de développement. Les disponibilités, les zones couvertes et les conditions de réservation doivent être confirmées avant chaque trajet.</p>
+</div>
+</section>
+<section class="soft" id="services">
+<div class="wrap">
+  <h2>Nos services</h2>
+  <p class="lead">Les fonctionnalités prévues pour faciliter l'organisation des déplacements.</p>
+  <div class="cards">
+    <article class="card"><div class="symbol">🚕</div><h3>Demande de taxi</h3><p>Indiquez votre lieu de départ, votre destination et les détails utiles de votre déplacement.</p></article>
+    <article class="card"><div class="symbol">📍</div><h3>Informations de trajet</h3><p>Retrouvez les informations communiquées concernant le chauffeur et le trajet accepté.</p></article>
+    <article class="card"><div class="symbol">💬</div><h3>Communication</h3><p>Échangez avec le chauffeur pour clarifier les détails pratiques de la prise en charge.</p></article>
+  </div>
+</div>
+</section>
+<section id="fonctionnement">
+<div class="wrap">
+  <h2>Comment ça marche ?</h2>
+  <div class="steps">
+    <div class="step"><div class="num">1</div><div><strong>Décrivez votre trajet</strong><br>Précisez le départ, la destination et le nombre de passagers.</div></div>
+    <div class="step"><div class="num">2</div><div><strong>Vérifiez la disponibilité</strong><br>La demande doit être confirmée selon les chauffeurs et les places disponibles.</div></div>
+    <div class="step"><div class="num">3</div><div><strong>Confirmez les détails</strong><br>Échangez avec le chauffeur avant la prise en charge.</div></div>
+  </div>
+</div>
+</section>
+<section class="soft" id="tarifs">
+<div class="wrap">
+  <h2>Tarifs</h2>
+  <p class="price-note">Les tarifs ne sont pas publiés sur ce site pour le moment. Le prix d'un trajet doit être communiqué et confirmé avant la réservation.</p>
+</div>
+</section>
+<section id="reservation">
+<div class="wrap">
+  <h2>Demander une réservation</h2>
+  <p class="lead">Ce formulaire est une maquette de présentation. Il ne transmet pas encore de réservation. La connexion à un système de réservation devra être configurée avant sa mise en service.</p>
+  <form onsubmit="event.preventDefault();document.getElementById('notice').hidden=false;">
+    <label for="name">Nom</label><input id="name" name="name" autocomplete="name" placeholder="Votre nom">
+    <label for="phone">Téléphone</label><input id="phone" name="phone" type="tel" placeholder="Votre numéro de téléphone">
+    <label for="from">Lieu de départ</label><input id="from" name="from" placeholder="Ex. : votre quartier">
+    <label for="to">Destination</label><input id="to" name="to" placeholder="Votre destination">
+    <label for="passengers">Nombre de passagers</label><select id="passengers" name="passengers"><option>1</option><option>2</option><option>3</option><option>4</option><option>5 ou plus</option></select>
+    <label for="details">Précisions (facultatif)</label><textarea id="details" name="details" rows="3" placeholder="Date, heure souhaitée ou autres détails"></textarea>
+    <button type="submit">Prévisualiser ma demande</button>
+    <p id="notice" class="small" hidden>La maquette fonctionne, mais aucune demande n'a été envoyée. Le formulaire doit être relié au service CangaCanga avant utilisation.</p>
+  </form>
+</div>
+</section>
+<section class="soft" id="contact">
+<div class="wrap">
+  <h2>Contact</h2>
+  <p class="lead">Pour toute question concernant CangaCanga, utilisez les coordonnées officielles du projet ci-dessous.</p>
+  <p><strong>Projet :</strong> CangaCanga</p>
+  <p><strong>Pays :</strong> Burundi</p>
+  <p><strong>Adresse :</strong> À compléter avec l'adresse professionnelle réelle, si applicable.</p>
+  <p><strong>Téléphone :</strong> À compléter avec le numéro officiel de contact.</p>
+  <p><strong>E-mail :</strong> À compléter avec une adresse de contact officielle.</p>
+</div>
+</section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> CangaCanga — Burundi. Informations à confirmer avant la mise en service.</div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
